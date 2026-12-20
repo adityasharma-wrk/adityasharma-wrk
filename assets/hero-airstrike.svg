@@ -1,0 +1,304 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="410" viewBox="0 0 900 410" fill="none">
+  <defs>
+    <!-- Cel-shaded twilight/dusk military anime sky -->
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0b0f19"/>
+      <stop offset="52%" stop-color="#1a1d2b"/>
+      <stop offset="82%" stop-color="#3b2626"/>
+      <stop offset="100%" stop-color="#141418"/>
+    </linearGradient>
+
+    <linearGradient id="afterburner" x1="1" y1="0.5" x2="0" y2="0.5">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="45%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
+    </linearGradient>
+
+    <radialGradient id="boomCore" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="38%" stop-color="#fb923c"/>
+      <stop offset="72%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#7f1d1d" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="glowFire" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="glowHud" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <clipPath id="sceneClip">
+      <rect x="2" y="2" width="896" height="406" rx="12"/>
+    </clipPath>
+
+    <style>
+      .hud { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; font-weight: 700; fill: #f8fafc; }
+      .ink { stroke: #0a0c10; stroke-width: 1.8; stroke-linejoin: round; }
+
+      /* Stealth Jet flyby loop (8s cycle) */
+      @keyframes jetFly {
+        0% { transform: translate(-220px, 78px); }
+        100% { transform: translate(980px, 56px); }
+      }
+      @keyframes flameFlicker {
+        0%, 100% { transform: scaleX(1); opacity: 0.95; }
+        50% { transform: scaleX(1.32); opacity: 1; }
+      }
+
+      /* Drone/Bomb 1 -> Target 1 (AgentReplay -> x=210, y=318) */
+      @keyframes drop1 {
+        0%, 10% { transform: translate(110px, 95px); opacity: 0; }
+        14% { opacity: 1; }
+        34% { transform: translate(210px, 312px); opacity: 1; }
+        36%, 100% { transform: translate(210px, 312px); opacity: 0; }
+      }
+      @keyframes boom1 {
+        0%, 33% { transform: scale(0.1); opacity: 0; }
+        37% { transform: scale(1.15); opacity: 1; }
+        46% { transform: scale(1.45); opacity: 0.85; }
+        54%, 100% { transform: scale(1.7); opacity: 0; }
+      }
+      @keyframes issue1 {
+        0%, 35% { opacity: 1; }
+        37%, 92% { opacity: 0; }
+        96%, 100% { opacity: 1; }
+      }
+      @keyframes fix1 {
+        0%, 38% { opacity: 0; transform: translateY(6px); }
+        44%, 90% { opacity: 1; transform: translateY(0px); }
+        95%, 100% { opacity: 0; }
+      }
+
+      /* Drone/Bomb 2 -> Target 2 (CircuitVerse -> x=465, y=318) */
+      @keyframes drop2 {
+        0%, 30% { transform: translate(365px, 86px); opacity: 0; }
+        34% { opacity: 1; }
+        54% { transform: translate(465px, 312px); opacity: 1; }
+        56%, 100% { transform: translate(465px, 312px); opacity: 0; }
+      }
+      @keyframes boom2 {
+        0%, 53% { transform: scale(0.1); opacity: 0; }
+        57% { transform: scale(1.2); opacity: 1; }
+        66% { transform: scale(1.5); opacity: 0.85; }
+        74%, 100% { transform: scale(1.75); opacity: 0; }
+      }
+      @keyframes issue2 {
+        0%, 55% { opacity: 1; }
+        57%, 92% { opacity: 0; }
+        96%, 100% { opacity: 1; }
+      }
+      @keyframes fix2 {
+        0%, 58% { opacity: 0; transform: translateY(6px); }
+        64%, 90% { opacity: 1; transform: translateY(0px); }
+        95%, 100% { opacity: 0; }
+      }
+
+      /* Drone/Bomb 3 -> Target 3 (Superset -> x=710, y=318) */
+      @keyframes drop3 {
+        0%, 50% { transform: translate(610px, 76px); opacity: 0; }
+        54% { opacity: 1; }
+        74% { transform: translate(710px, 312px); opacity: 1; }
+        76%, 100% { transform: translate(710px, 312px); opacity: 0; }
+      }
+      @keyframes boom3 {
+        0%, 73% { transform: scale(0.1); opacity: 0; }
+        77% { transform: scale(1.2); opacity: 1; }
+        85% { transform: scale(1.5); opacity: 0.85; }
+        92%, 100% { transform: scale(1.75); opacity: 0; }
+      }
+      @keyframes issue3 {
+        0%, 75% { opacity: 1; }
+        77%, 93% { opacity: 0; }
+        97%, 100% { opacity: 1; }
+      }
+      @keyframes fix3 {
+        0%, 78% { opacity: 0; transform: translateY(6px); }
+        83%, 93% { opacity: 1; transform: translateY(0px); }
+        97%, 100% { opacity: 0; }
+      }
+
+      @keyframes recBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.25; } }
+
+      .jet-group { animation: jetFly 8s linear infinite; }
+      .flame { transform-origin: 0px 0px; animation: flameFlicker 0.16s ease-in-out infinite; }
+      .d1 { animation: drop1 8s ease-in infinite; }
+      .d2 { animation: drop2 8s ease-in infinite; }
+      .d3 { animation: drop3 8s ease-in infinite; }
+      .b1 { transform-origin: 210px 312px; animation: boom1 8s ease-out infinite; }
+      .b2 { transform-origin: 465px 312px; animation: boom2 8s ease-out infinite; }
+      .b3 { transform-origin: 710px 312px; animation: boom3 8s ease-out infinite; }
+      .i1 { animation: issue1 8s linear infinite; }
+      .i2 { animation: issue2 8s linear infinite; }
+      .i3 { animation: issue3 8s linear infinite; }
+      .f1 { animation: fix1 8s ease-out infinite; }
+      .f2 { animation: fix2 8s ease-out infinite; }
+      .f3 { animation: fix3 8s ease-out infinite; }
+      .rec { animation: recBlink 1.2s step-end infinite; }
+    </style>
+  </defs>
+
+  <!-- Outer Frame -->
+  <rect x="2" y="2" width="896" height="406" rx="12" fill="url(#skyGrad)" stroke="#27272a" stroke-width="1.6"/>
+
+  <g clip-path="url(#sceneClip)">
+    <!-- Cel-shaded Anime Cloud Silhouettes -->
+    <path d="M 40 165 Q 85 130 135 152 Q 175 125 220 155 Q 250 152 270 175 L 20 175 Z" fill="#27293d" opacity="0.55"/>
+    <path d="M 590 142 Q 645 104 705 130 Q 755 98 815 132 Q 860 128 890 156 L 560 156 Z" fill="#27293d" opacity="0.55"/>
+
+    <!-- Distant Cel-Shaded Mountain Ridge -->
+    <polygon points="0,335 95,245 190,295 310,222 430,288 555,215 685,280 795,232 900,290 900,410 0,410" fill="#181a24" stroke="#0a0c10" stroke-width="1.5"/>
+    <!-- Highlight ridge facets (cel-shaded) -->
+    <polygon points="310,222 355,260 310,290" fill="#252836"/>
+    <polygon points="555,215 605,258 555,285" fill="#252836"/>
+
+    <!-- Tactical Ground Floor -->
+    <rect x="0" y="326" width="900" height="84" fill="#101218" stroke="#0a0c10" stroke-width="1.6"/>
+    <line x1="0" y1="326" x2="900" y2="326" stroke="#3f3f46" stroke-width="1" stroke-dasharray="10 6"/>
+
+    <!-- === TARGET 1: ISSUE -> BOOM -> FIXED (AgentReplay) === -->
+    <g transform="translate(210, 322)">
+      <!-- Armored Bunker Base -->
+      <polygon points="-38,6 -28,-10 28,-10 38,6" fill="#3f4636" class="ink"/>
+      <rect x="-20" y="-16" width="40" height="8" fill="#555e49" class="ink"/>
+      <!-- Red ISSUE state -->
+      <g class="i1">
+        <rect x="-46" y="-52" width="92" height="22" rx="4" fill="#1f0a0c" stroke="#ef4444" stroke-width="1.4"/>
+        <circle cx="-33" cy="-41" r="3" fill="#ef4444"/>
+        <text x="6" y="-37" text-anchor="middle" class="hud" font-size="10.5" font-weight="700" fill="#fca5a5">ISSUE #1</text>
+      </g>
+      <!-- Green FIXED state -->
+      <g class="f1">
+        <rect x="-50" y="-52" width="100" height="22" rx="4" fill="#062115" stroke="#10b981" stroke-width="1.5" filter="url(#glowHud)"/>
+        <text x="0" y="-37" text-anchor="middle" class="hud" font-size="10.5" font-weight="800" fill="#34d399">FIXED ✓</text>
+      </g>
+      <text x="0" y="24" text-anchor="middle" class="hud" font-size="10" fill="#94a3b8">AgentReplay</text>
+    </g>
+
+    <!-- === TARGET 2: ISSUE -> BOOM -> FIXED (CircuitVerse) === -->
+    <g transform="translate(465, 322)">
+      <polygon points="-38,6 -28,-10 28,-10 38,6" fill="#3f4636" class="ink"/>
+      <rect x="-20" y="-16" width="40" height="8" fill="#555e49" class="ink"/>
+      <g class="i2">
+        <rect x="-46" y="-52" width="92" height="22" rx="4" fill="#1f0a0c" stroke="#ef4444" stroke-width="1.4"/>
+        <circle cx="-33" cy="-41" r="3" fill="#ef4444"/>
+        <text x="6" y="-37" text-anchor="middle" class="hud" font-size="10.5" font-weight="700" fill="#fca5a5">ISSUE #2</text>
+      </g>
+      <g class="f2">
+        <rect x="-50" y="-52" width="100" height="22" rx="4" fill="#062115" stroke="#10b981" stroke-width="1.5" filter="url(#glowHud)"/>
+        <text x="0" y="-37" text-anchor="middle" class="hud" font-size="10.5" font-weight="800" fill="#34d399">FIXED ✓</text>
+      </g>
+      <text x="0" y="24" text-anchor="middle" class="hud" font-size="10" fill="#94a3b8">CircuitVerse</text>
+    </g>
+
+    <!-- === TARGET 3: ISSUE -> BOOM -> FIXED (Superset) === -->
+    <g transform="translate(710, 322)">
+      <polygon points="-38,6 -28,-10 28,-10 38,6" fill="#3f4636" class="ink"/>
+      <rect x="-20" y="-16" width="40" height="8" fill="#555e49" class="ink"/>
+      <g class="i3">
+        <rect x="-46" y="-52" width="92" height="22" rx="4" fill="#1f0a0c" stroke="#ef4444" stroke-width="1.4"/>
+        <circle cx="-33" cy="-41" r="3" fill="#ef4444"/>
+        <text x="6" y="-37" text-anchor="middle" class="hud" font-size="10.5" font-weight="700" fill="#fca5a5">ISSUE #3</text>
+      </g>
+      <g class="f3">
+        <rect x="-50" y="-52" width="100" height="22" rx="4" fill="#062115" stroke="#10b981" stroke-width="1.5" filter="url(#glowHud)"/>
+        <text x="0" y="-37" text-anchor="middle" class="hud" font-size="10.5" font-weight="800" fill="#34d399">FIXED ✓</text>
+      </g>
+      <text x="0" y="24" text-anchor="middle" class="hud" font-size="10" fill="#94a3b8">Apache Superset</text>
+    </g>
+
+    <!-- === DEPLOYED DRONES / GUIDED BOMBS === -->
+    <!-- Bomb/Drone 1 -->
+    <g class="d1">
+      <line x1="-18" y1="-26" x2="0" y2="0" stroke="#fb923c" stroke-width="2.2" stroke-linecap="round"/>
+      <polygon points="0,8 -6,-6 0,-3 6,-6" fill="#6f7755" class="ink" transform="rotate(-24)"/>
+      <rect x="10" y="-12" width="80" height="17" rx="3" fill="#0c0e12" stroke="#f97316" stroke-width="1"/>
+      <text x="50" y="0" text-anchor="middle" class="tag">AgentReplay</text>
+    </g>
+
+    <!-- Bomb/Drone 2 -->
+    <g class="d2">
+      <line x1="-18" y1="-26" x2="0" y2="0" stroke="#38bdf8" stroke-width="2.2" stroke-linecap="round"/>
+      <polygon points="0,8 -6,-6 0,-3 6,-6" fill="#64748b" class="ink" transform="rotate(-24)"/>
+      <rect x="10" y="-12" width="84" height="17" rx="3" fill="#0c0e12" stroke="#38bdf8" stroke-width="1"/>
+      <text x="52" y="0" text-anchor="middle" class="tag">CircuitVerse</text>
+    </g>
+
+    <!-- Bomb/Drone 3 -->
+    <g class="d3">
+      <line x1="-18" y1="-26" x2="0" y2="0" stroke="#fb923c" stroke-width="2.2" stroke-linecap="round"/>
+      <polygon points="0,8 -6,-6 0,-3 6,-6" fill="#6f7755" class="ink" transform="rotate(-24)"/>
+      <rect x="10" y="-12" width="66" height="17" rx="3" fill="#0c0e12" stroke="#f97316" stroke-width="1"/>
+      <text x="43" y="0" text-anchor="middle" class="tag">Superset</text>
+    </g>
+
+    <!-- === ANIME BILLOWING SMOKE + MOLTEN BOOM EXPLOSIONS === -->
+    <!-- Boom 1 -->
+    <g class="b1">
+      <circle cx="210" cy="312" r="34" fill="#27272a" stroke="#0a0c10" stroke-width="2"/>
+      <circle cx="192" cy="300" r="22" fill="#3f3f46" stroke="#0a0c10" stroke-width="1.6"/>
+      <circle cx="228" cy="302" r="20" fill="#27272a" stroke="#0a0c10" stroke-width="1.6"/>
+      <circle cx="210" cy="312" r="26" fill="url(#boomCore)" filter="url(#glowFire)"/>
+      <circle cx="210" cy="312" r="46" fill="none" stroke="#fb923c" stroke-width="2.5" stroke-dasharray="14 8"/>
+      <text x="210" y="274" text-anchor="middle" class="hud" font-size="13" font-weight="900" fill="#fef08a" stroke="#0a0c10" stroke-width="0.7">BOOM!</text>
+    </g>
+
+    <!-- Boom 2 -->
+    <g class="b2">
+      <circle cx="465" cy="312" r="36" fill="#27272a" stroke="#0a0c10" stroke-width="2"/>
+      <circle cx="445" cy="298" r="22" fill="#3f3f46" stroke="#0a0c10" stroke-width="1.6"/>
+      <circle cx="485" cy="300" r="20" fill="#27272a" stroke="#0a0c10" stroke-width="1.6"/>
+      <circle cx="465" cy="312" r="28" fill="url(#boomCore)" filter="url(#glowFire)"/>
+      <circle cx="465" cy="312" r="48" fill="none" stroke="#fb923c" stroke-width="2.5" stroke-dasharray="14 8"/>
+      <text x="465" y="274" text-anchor="middle" class="hud" font-size="13" font-weight="900" fill="#fef08a" stroke="#0a0c10" stroke-width="0.7">BOOM!</text>
+    </g>
+
+    <!-- Boom 3 -->
+    <g class="b3">
+      <circle cx="710" cy="312" r="36" fill="#27272a" stroke="#0a0c10" stroke-width="2"/>
+      <circle cx="690" cy="298" r="22" fill="#3f3f46" stroke="#0a0c10" stroke-width="1.6"/>
+      <circle cx="730" cy="300" r="20" fill="#27272a" stroke="#0a0c10" stroke-width="1.6"/>
+      <circle cx="710" cy="312" r="28" fill="url(#boomCore)" filter="url(#glowFire)"/>
+      <circle cx="710" cy="312" r="48" fill="none" stroke="#fb923c" stroke-width="2.5" stroke-dasharray="14 8"/>
+      <text x="710" y="274" text-anchor="middle" class="hud" font-size="13" font-weight="900" fill="#fef08a" stroke="#0a0c10" stroke-width="0.7">BOOM!</text>
+    </g>
+
+    <!-- === CEL-SHADED STEALTH FIGHTER JET (adityasharma-wrk) === -->
+    <g class="jet-group">
+      <!-- Fiery Afterburner Flame -->
+      <g transform="translate(-48, 0)">
+        <polygon points="0,-5 -44,0 0,5" fill="url(#afterburner)" class="flame" filter="url(#glowFire)"/>
+      </g>
+      <!-- Stealth Fighter Body (Cel-Shaded Gunmetal + Olive Accent + Bold Ink) -->
+      <polygon points="62,2 24,-10 -12,-28 -26,-26 -14,-8 -48,-6 -54,0 -48,6 -14,8 -26,22 -12,24 24,10" fill="#525a69" class="ink"/>
+      <!-- Cel-shaded lower armor shadow -->
+      <polygon points="62,2 24,10 -14,8 -48,6 -54,0 16,2" fill="#353b47"/>
+      <!-- Olive-drab wing stripe -->
+      <polygon points="-4,-18 -14,-24 -20,-22 -10,-14" fill="#6f7755"/>
+      <!-- Glowing Amber Cockpit Canopy -->
+      <polygon points="34,-2 14,-7 6,-2 14,1" fill="#fb923c" stroke="#0a0c10" stroke-width="1.3"/>
+      <!-- Callsign Banner Trailing Above Jet -->
+      <rect x="-52" y="-50" width="132" height="20" rx="4" fill="#0b0d12" fill-opacity="0.92" stroke="#f97316" stroke-width="1.3"/>
+      <text x="14" y="-36" text-anchor="middle" class="hud" font-size="10.5" font-weight="800" fill="#f8fafc">adityasharma-wrk</text>
+    </g>
+  </g>
+
+  <!-- Corner Military HUD Crosshairs -->
+  <path d="M 16 32 L 16 16 L 34 16" stroke="#f97316" stroke-width="2"/>
+  <path d="M 884 32 L 884 16 L 866 16" stroke="#f97316" stroke-width="2"/>
+  <path d="M 16 378 L 16 394 L 34 394" stroke="#38bdf8" stroke-width="2"/>
+  <path d="M 884 378 L 884 394 L 866 394" stroke="#38bdf8" stroke-width="2"/>
+
+  <!-- Top Cockpit HUD Bar -->
+  <circle cx="34" cy="29" r="4" fill="#ef4444" class="rec"/>
+  <text x="46" y="33" class="hud" font-size="11" font-weight="700" fill="#f8fafc" letter-spacing="1.2">REC // SORTIE: ADITYASHARMA-WRK — PRECISION ISSUE STRIKE</text>
+  <text x="862" y="33" text-anchor="end" class="hud" font-size="10.5" fill="#fb923c" letter-spacing="0.8">PAYLOAD: OPEN-SOURCE · STATUS: LOCKED</text>
+
+  <!-- Bottom HUD Bar -->
+  <text x="34" y="384" class="hud" font-size="10" fill="#94a3b8" letter-spacing="0.9">MISSION: DETECT ISSUE → DEPLOY DRONE → BOOM → FIXED ✓</text>
+  <text x="862" y="384" text-anchor="end" class="hud" font-size="10" fill="#38bdf8" letter-spacing="0.8">AIRSPACE: GITHUB // LIVE</text>
+</svg>
