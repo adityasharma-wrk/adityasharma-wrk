@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="30" viewBox="0 0 900 30" fill="none">
+  <defs>
+    <linearGradient id="trail" x1="1" y1="0.5" x2="0" y2="0.5">
+      <stop offset="0%" stop-color="#fef08a"/>
+      <stop offset="40%" stop-color="#f97316"/>
+      <stop offset="100%" stop-color="#ef4444" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="divBoom" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="45%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#dc2626" stop-opacity="0"/>
+    </radialGradient>
+    <style>
+      @keyframes fireShell {
+        0% { transform: translateX(30px); opacity: 0; }
+        5% { opacity: 1; }
+        74% { transform: translateX(846px); opacity: 1; }
+        76%, 100% { transform: translateX(846px); opacity: 0; }
+      }
+      @keyframes muzzleFlash {
+        0%, 3% { opacity: 1; transform: scale(1.2); }
+        10%, 100% { opacity: 0; transform: scale(0.3); }
+      }
+      @keyframes endBlast {
+        0%, 73% { opacity: 0; transform: scale(0.15); }
+        78% { opacity: 1; transform: scale(1.25); }
+        88% { opacity: 0.75; transform: scale(1.55); }
+        96%, 100% { opacity: 0; transform: scale(1.8); }
+      }
+      .shell { animation: fireShell 4.2s cubic-bezier(0.25, 0.1, 0.25, 1) infinite; }
+      .muzzle { transform-origin: 28px 15px; animation: muzzleFlash 4.2s ease-out infinite; }
+      .blast { transform-origin: 866px 15px; animation: endBlast 4.2s ease-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Base Track Line -->
+  <line x1="24" y1="15" x2="866" y2="15" stroke="#27272a" stroke-width="1.4"/>
+
+  <!-- Left Launcher / Gun Muzzle (Cel-Shaded Olive-Drab) -->
+  <rect x="4" y="10" width="22" height="10" rx="2" fill="#6f7755" stroke="#0a0c10" stroke-width="1.5"/>
+  <rect x="22" y="12" width="7" height="6" fill="#3f4636" stroke="#0a0c10" stroke-width="1.2"/>
+  <circle cx="30" cy="15" r="7" fill="url(#divBoom)" class="muzzle"/>
+
+  <!-- Right Armored Target Block -->
+  <rect x="866" y="8" width="24" height="14" rx="2" fill="#3f4636" stroke="#0a0c10" stroke-width="1.5"/>
+  <rect x="870" y="12" width="16" height="6" fill="#ef4444" opacity="0.85"/>
+
+  <!-- Flying Missile / Shell -->
+  <g class="shell">
+    <rect x="-56" y="13.5" width="52" height="3" rx="1.5" fill="url(#trail)"/>
+    <polygon points="10,15 0,11 -6,11 -4,15 -6,19 0,19" fill="#e2e8f0" stroke="#0a0c10" stroke-width="1.3"/>
+    <polygon points="10,15 5,13 5,17" fill="#ef4444"/>
+  </g>
+
+  <!-- Impact Blast at Right End -->
+  <g class="blast">
+    <circle cx="866" cy="15" r="12" fill="#27272a" stroke="#0a0c10" stroke-width="1.5"/>
+    <circle cx="866" cy="15" r="10" fill="url(#divBoom)"/>
+    <circle cx="866" cy="15" r="13.5" fill="none" stroke="#fb923c" stroke-width="1.6" stroke-dasharray="5 3"/>
+  </g>
+</svg>
