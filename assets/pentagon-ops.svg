@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="360" viewBox="0 0 900 360" fill="none">
+  <defs>
+    <filter id="pentGlow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <style>
+      .hud { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .wing-title { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; font-weight: 800; fill: #f8fafc; }
+      .wing-sub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9.5px; fill: #94a3b8; }
+      .ink { stroke: #0a0c10; stroke-width: 1.6; stroke-linejoin: round; }
+      @keyframes corridorPulse {
+        to { stroke-dashoffset: -24; }
+      }
+      @keyframes hqPulse {
+        0%, 100% { opacity: 0.7; }
+        50% { opacity: 1; }
+      }
+      .corridor { stroke-dasharray: 5 5; animation: corridorPulse 2s linear infinite; }
+      .hq { animation: hqPulse 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Frame -->
+  <rect x="2" y="2" width="896" height="356" rx="12" fill="#0d1016" stroke="#27272a" stroke-width="1.5"/>
+
+  <!-- Top Tactical Header -->
+  <text x="26" y="30" class="hud" font-size="11" font-weight="700" fill="#f97316" letter-spacing="1.2">PENTAGON_HQ // 5-RING ACTIVE DEPLOYMENTS</text>
+  <text x="874" y="30" text-anchor="end" class="hud" font-size="10.5" fill="#64748b">SECTORS: 5 WINGS · STATUS: OPERATIONAL</text>
+
+  <!-- === US PENTAGON 5 CONCENTRIC RINGS (Center at 450, 192) === -->
+  <!-- Ring E (Outer Olive-Drab Cel-Shaded Armor) -->
+  <polygon points="450,72 564,155 520,289 380,289 336,155" fill="#2e3528" class="ink"/>
+  <!-- Ring D -->
+  <polygon points="450,94 543,162 508,272 392,272 357,162" fill="#1e242c" stroke="#475569" stroke-width="1.2"/>
+  <!-- Ring C -->
+  <polygon points="450,116 522,169 495,254 405,254 378,169" fill="#3a4232" stroke="#0a0c10" stroke-width="1.3"/>
+  <!-- Ring B -->
+  <polygon points="450,138 501,175 482,236 418,236 399,175" fill="#181d25" stroke="#38bdf8" stroke-width="1"/>
+  <!-- Ring A (Inner Courtyard) -->
+  <polygon points="450,160 480,182 469,218 431,218 420,182" fill="#0f172a" stroke="#f97316" stroke-width="1.5" filter="url(#pentGlow)" class="hq"/>
+
+  <!-- 5 Animated Corridors from Courtyard to Wings -->
+  <line x1="450" y1="192" x2="450" y2="72" stroke="#38bdf8" stroke-width="1.5" class="corridor"/>
+  <line x1="450" y1="192" x2="564" y2="155" stroke="#10b981" stroke-width="1.5" class="corridor"/>
+  <line x1="450" y1="192" x2="520" y2="289" stroke="#ef4444" stroke-width="1.5" class="corridor"/>
+  <line x1="450" y1="192" x2="380" y2="289" stroke="#f97316" stroke-width="1.5" class="corridor"/>
+  <line x1="450" y1="192" x2="336" y2="155" stroke="#a855f7" stroke-width="1.5" class="corridor"/>
+
+  <!-- Center Courtyard Label -->
+  <text x="450" y="190" text-anchor="middle" class="hud" font-size="9.5" font-weight="800" fill="#f8fafc">HQ</text>
+  <text x="450" y="203" text-anchor="middle" class="hud" font-size="8" fill="#fb923c">ADITYA</text>
+
+  <!-- === 5 WING CALLOUT PANELS === -->
+  <!-- Wing 01 (Top) - Apache Superset -->
+  <line x1="450" y1="72" x2="450" y2="56" stroke="#38bdf8" stroke-width="1.3"/>
+  <rect x="348" y="38" width="204" height="32" rx="6" fill="#12161f" stroke="#38bdf8" stroke-width="1.3"/>
+  <text x="450" y="52" text-anchor="middle" class="wing-title">01 · APACHE SUPERSET</text>
+  <text x="450" y="64" text-anchor="middle" class="wing-sub">Data Viz &amp; Exploration Platform</text>
+
+  <!-- Wing 02 (Right Upper) - Submitty -->
+  <line x1="564" y1="155" x2="626" y2="140" stroke="#10b981" stroke-width="1.3"/>
+  <rect x="626" y="114" width="240" height="46" rx="6" fill="#12161f" stroke="#10b981" stroke-width="1.3"/>
+  <text x="642" y="133" class="wing-title">02 · SUBMITTY</text>
+  <text x="642" y="149" class="wing-sub">Automated Grading &amp; Submission Engine</text>
+
+  <!-- Wing 03 (Right Lower) - Metasploit -->
+  <line x1="520" y1="289" x2="626" y2="274" stroke="#ef4444" stroke-width="1.3"/>
+  <rect x="626" y="248" width="240" height="46" rx="6" fill="#12161f" stroke="#ef4444" stroke-width="1.3"/>
+  <text x="642" y="267" class="wing-title">03 · METASPLOIT</text>
+  <text x="642" y="283" class="wing-sub">Security Research &amp; Exploit Framework</text>
+
+  <!-- Wing 04 (Left Lower) - AgentReplay -->
+  <line x1="380" y1="289" x2="274" y2="274" stroke="#f97316" stroke-width="1.3"/>
+  <rect x="34" y="248" width="240" height="46" rx="6" fill="#12161f" stroke="#f97316" stroke-width="1.3"/>
+  <text x="50" y="267" class="wing-title">04 · AGENTREPLAY</text>
+  <text x="50" y="283" class="wing-sub">Deterministic AI Agent Tool Replay</text>
+
+  <!-- Wing 05 (Left Upper) - CircuitVerse -->
+  <line x1="336" y1="155" x2="274" y2="140" stroke="#a855f7" stroke-width="1.3"/>
+  <rect x="34" y="114" width="240" height="46" rx="6" fill="#12161f" stroke="#a855f7" stroke-width="1.3"/>
+  <text x="50" y="133" class="wing-title">05 · CIRCUITVERSE</text>
+  <text x="50" y="149" class="wing-sub">Digital Logic &amp; Circuit Simulation</text>
+
+  <!-- Bottom Legend -->
+  <text x="450" y="338" text-anchor="middle" class="hud" font-size="9.5" fill="#64748b">CLICK WING LINKS BELOW TO INSPECT REPOSITORY COORDINATES</text>
+</svg>
