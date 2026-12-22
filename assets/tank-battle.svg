@@ -50,7 +50,7 @@
 
   <!-- Top Arcade Tactical Bar -->
   <text x="26" y="31" class="title">TANK_BATTLE // ARMORED CONTRIBUTION ARENA (@adityasharma-wrk)</text>
-  <text x="874" y="31" text-anchor="end" class="stats">BRICKS: 75 · ACTIVE: 16d · STREAK: 9d</text>
+  <text x="874" y="31" text-anchor="end" class="stats">BRICKS: 76 · ACTIVE: 16d · STREAK: 9d</text>
 
   <!-- Month Labels -->
   <text x="34.0" y="55" class="month">Dec</text><text x="65.0" y="55" class="month">Jan</text><text x="127.0" y="55" class="month">Feb</text><text x="189.0" y="55" class="month">Mar</text><text x="266.5" y="55" class="month">Apr</text><text x="328.5" y="55" class="month">May</text><text x="406.0" y="55" class="month">Jun</text><text x="468.0" y="55" class="month">Jul</text><text x="530.0" y="55" class="month">Aug</text><text x="607.5" y="55" class="month">Sep</text><text x="669.5" y="55" class="month">Oct</text><text x="731.5" y="55" class="month">Nov</text><text x="809.0" y="55" class="month">Dec</text>
