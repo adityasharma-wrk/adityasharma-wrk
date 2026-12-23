@@ -43,29 +43,29 @@
   <text x="24" y="76" class="mono" font-size="9.5" font-weight="700" fill="#94a3b8" letter-spacing="1">■ CORE METRICS</text>
 
   <text x="24" y="100" class="mono-dim" font-size="9">CONTRIBUTIONS</text>
-  <text x="234" y="100" text-anchor="end" class="mono-bright" font-size="9.5">76</text>
+  <text x="234" y="100" text-anchor="end" class="mono-bright" font-size="9.5">83</text>
   <rect x="24" y="106" width="210" height="5" rx="2.5" fill="#181b22"/>
-  <rect x="24" y="106" width="159" height="5" rx="2.5" fill="#38bdf8"/>
+  <rect x="24" y="106" width="174" height="5" rx="2.5" fill="#38bdf8"/>
 
   <text x="24" y="128" class="mono-dim" font-size="9">PULL REQUESTS</text>
-  <text x="234" y="128" text-anchor="end" class="mono-bright" font-size="9.5">27</text>
+  <text x="234" y="128" text-anchor="end" class="mono-bright" font-size="9.5">33</text>
   <rect x="24" y="134" width="210" height="5" rx="2.5" fill="#181b22"/>
-  <rect x="24" y="134" width="189" height="5" rx="2.5" fill="#38bdf8"/>
+  <rect x="24" y="134" width="210" height="5" rx="2.5" fill="#38bdf8"/>
 
   <text x="24" y="156" class="mono-dim" font-size="9">ACTIVE STREAK</text>
-  <text x="234" y="156" text-anchor="end" class="mono-bright" font-size="9.5">9 DAYS</text>
+  <text x="234" y="156" text-anchor="end" class="mono-bright" font-size="9.5">10 DAYS</text>
   <rect x="24" y="162" width="210" height="5" rx="2.5" fill="#181b22"/>
-  <rect x="24" y="162" width="135" height="5" rx="2.5" fill="#f59e0b"/>
+  <rect x="24" y="162" width="150" height="5" rx="2.5" fill="#f59e0b"/>
 
   <text x="24" y="184" class="mono-dim" font-size="9">REPOS DEPLOYED</text>
-  <text x="234" y="184" text-anchor="end" class="mono-bright" font-size="9.5">9</text>
+  <text x="234" y="184" text-anchor="end" class="mono-bright" font-size="9.5">11</text>
   <rect x="24" y="190" width="210" height="5" rx="2.5" fill="#181b22"/>
-  <rect x="24" y="190" width="126" height="5" rx="2.5" fill="#10b981"/>
+  <rect x="24" y="190" width="154" height="5" rx="2.5" fill="#10b981"/>
 
   <!-- Campaign Log Box -->
   <rect x="20" y="212" width="220" height="206" rx="8" fill="#0f1117" stroke="#1e222a" stroke-width="1.2"/>
   <text x="32" y="232" class="mono" font-size="9.5" font-weight="700" fill="#f59e0b" letter-spacing="0.8">⚡ CAMPAIGN LOG</text>
-  <rect x="30" y="248" width="6" height="6" rx="1" fill="#38bdf8"/><text x="44" y="254" class="mono-dim" font-size="8.5">OP_LOG // PR #11562</text><text x="30" y="270" class="mono-bright" font-size="10">sugarlabs/musicblocks</text><text x="30" y="284" class="mono-dim" font-size="8.5">STATUS: [ <tspan fill="#38bdf8">OPEN</tspan> ]</text><rect x="30" y="302" width="6" height="6" rx="1" fill="#38bdf8"/><text x="44" y="308" class="mono-dim" font-size="8.5">OP_LOG // PR #4723</text><text x="30" y="324" class="mono-bright" font-size="10">openMF/web-app</text><text x="30" y="338" class="mono-dim" font-size="8.5">STATUS: [ <tspan fill="#38bdf8">OPEN</tspan> ]</text><rect x="30" y="356" width="6" height="6" rx="1" fill="#38bdf8"/><text x="44" y="362" class="mono-dim" font-size="8.5">OP_LOG // PR #28788</text><text x="30" y="378" class="mono-bright" font-size="10">oppia/oppia</text><text x="30" y="392" class="mono-dim" font-size="8.5">STATUS: [ <tspan fill="#38bdf8">OPEN</tspan> ]</text>
+  <rect x="30" y="248" width="6" height="6" rx="1" fill="#38bdf8"/><text x="44" y="254" class="mono-dim" font-size="8.5">OP_LOG // PR #22471</text><text x="30" y="270" class="mono-bright" font-size="10">rapid7/metasploit-framework</text><text x="30" y="284" class="mono-dim" font-size="8.5">STATUS: [ <tspan fill="#38bdf8">OPEN</tspan> ]</text><rect x="30" y="302" width="6" height="6" rx="1" fill="#38bdf8"/><text x="44" y="308" class="mono-dim" font-size="8.5">OP_LOG // PR #677</text><text x="30" y="324" class="mono-bright" font-size="10">xDarkPhoneix/Git-GitHub-Assi</text><text x="30" y="338" class="mono-dim" font-size="8.5">STATUS: [ <tspan fill="#38bdf8">OPEN</tspan> ]</text><rect x="30" y="356" width="6" height="6" rx="1" fill="#38bdf8"/><text x="44" y="362" class="mono-dim" font-size="8.5">OP_LOG // PR #22466</text><text x="30" y="378" class="mono-bright" font-size="10">rapid7/metasploit-framework</text><text x="30" y="392" class="mono-dim" font-size="8.5">STATUS: [ <tspan fill="#38bdf8">OPEN</tspan> ]</text>
 
   <!-- === CENTER COLUMN: CEL-SHADED OPERATOR PORTRAIT + 3 STAT TILES === -->
   <rect x="262" y="66" width="376" height="276" rx="8" fill="#101319" stroke="#222630" stroke-width="1.3"/>
@@ -102,15 +102,15 @@
   <!-- 3 Bottom Stat Tiles -->
   <rect x="262" y="354" width="118" height="64" rx="6" fill="#101319" stroke="#1e222a"/>
   <text x="321" y="376" text-anchor="middle" class="mono-dim" font-size="8.5" letter-spacing="0.8">CONTRIBUTIONS</text>
-  <text x="321" y="404" text-anchor="middle" class="hud" font-size="22" font-weight="800" fill="#f8fafc">76</text>
+  <text x="321" y="404" text-anchor="middle" class="hud" font-size="22" font-weight="800" fill="#f8fafc">83</text>
 
   <rect x="391" y="354" width="118" height="64" rx="6" fill="#0d1b24" stroke="#38bdf8" stroke-width="1.2"/>
   <text x="450" y="376" text-anchor="middle" class="mono" font-size="8.5" fill="#7dd3fc" letter-spacing="0.8">ACTIVE STREAK</text>
-  <text x="450" y="404" text-anchor="middle" class="hud" font-size="22" font-weight="800" fill="#38bdf8">9d</text>
+  <text x="450" y="404" text-anchor="middle" class="hud" font-size="22" font-weight="800" fill="#38bdf8">10d</text>
 
   <rect x="520" y="354" width="118" height="64" rx="6" fill="#101319" stroke="#1e222a"/>
   <text x="579" y="376" text-anchor="middle" class="mono-dim" font-size="8.5" letter-spacing="0.8">PULL REQUESTS</text>
-  <text x="579" y="404" text-anchor="middle" class="hud" font-size="22" font-weight="800" fill="#f59e0b">27</text>
+  <text x="579" y="404" text-anchor="middle" class="hud" font-size="22" font-weight="800" fill="#f59e0b">33</text>
 
   <!-- === RIGHT COLUMN: SQUAD SECTORS + RADAR FEED + DEPLOY CTA === -->
   <text x="660" y="76" class="mono" font-size="9.5" font-weight="700" fill="#f59e0b" letter-spacing="1">■ ACTIVE SQUAD</text>
@@ -137,7 +137,7 @@
   <circle cx="769" cy="304" r="14" stroke="#1e293b" stroke-width="1"/>
   <circle cx="769" cy="304" r="4" fill="none" stroke="#38bdf8" stroke-width="1.4" class="rping"/>
   <circle cx="769" cy="304" r="3.5" fill="#38bdf8" filter="url(#visGlow)"/>
-  <text x="672" y="340" class="mono-dim" font-size="8">PUBLIC_REPOS: 19 // LIVE</text>
+  <text x="672" y="340" class="mono-dim" font-size="8">PUBLIC_REPOS: 20 // LIVE</text>
 
   <!-- Bold Amber DEPLOY MISSION Button -->
   <rect x="660" y="362" width="218" height="56" rx="6" fill="#f59e0b" stroke="#08090c" stroke-width="1.5"/>
