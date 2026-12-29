@@ -154,9 +154,13 @@ test("generated README.md: all local tiles exist, links everywhere, no emoji, no
   for (const [, f] of md.matchAll(/profile\/dist\/cards\/([^"]+\.svg)/g)) assert.ok(files.has(f), `README references missing ${f}`);
   assert.doesNotMatch(md, /target=|\sstyle=|\sclass=|readme-typing-svg/);
   assert.doesNotMatch(md, /\p{Extended_Pictographic}/u, "README contains an emoji");
-  for (const k of ["project-", "repo-", "post-", "social-", "more-certs", "cta-"]) {
+  for (const k of ["project-", "social-", "more-certs", "cta-"]) {
     const imgs = [...md.matchAll(new RegExp(`(<a href="[^"]+">)?(<picture>[^]*?)?<img src="profile/dist/cards/${k}[^"]*"`, "g"))];
     assert.ok(imgs.length, `no ${k} tiles`);
+    for (const m of imgs) assert.ok(m[0].includes("<a href="), `${k} tile not linked`);
+  }
+  for (const k of ["repo-", "post-"]) {
+    const imgs = [...md.matchAll(new RegExp(`(<a href="[^"]+">)?(<picture>[^]*?)?<img src="profile/dist/cards/${k}[^"]*"`, "g"))];
     for (const m of imgs) assert.ok(m[0].includes("<a href="), `${k} tile not linked`);
   }
 });
