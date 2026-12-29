@@ -1,0 +1,179 @@
+{
+  "name": "Aditya Sharma",
+  "handle": "adityasharma-wrk",
+  "headline": "Open-Source Contributor & Fullstack Developer",
+  "tagline": "Building AI tools, full-stack systems, and shipping open-source PRs.",
+  "location": "India",
+  "summary": "Developer and open-source contributor working across Python, TypeScript, C++, and full-stack web systems. Passionate about AI tooling, security research, and contributing to high-impact open-source ecosystems.",
+  "availability": "Open to collaboration",
+  "current": {
+    "role": "Open-Source Contributor",
+    "company": "GSoC & Community Orgs",
+    "since": "2026-09"
+  },
+  "experience": [
+    {
+      "role": "Open-Source Contributor",
+      "company": "Apache Superset · Submitty · Mifos · SugarLabs",
+      "start": "2026-09",
+      "end": null,
+      "highlights": [
+        "Shipping bug fixes, features, and PRs across large codebases",
+        "Python, TypeScript, PHP, and AI agent tooling"
+      ]
+    },
+    {
+      "role": "Builder & Systems Learner",
+      "company": "Personal & Open-Source Projects",
+      "start": "2026-01",
+      "end": null,
+      "highlights": [
+        "Exploring AI agents, backend systems, and security frameworks",
+        "Building and shipping code in public on GitHub"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "Computer Science & Software Engineering",
+      "school": "Open-Source & Self-Driven Engineering",
+      "year": "2026-Present"
+    }
+  ],
+  "certifications": [
+    {
+      "name": "Active Open-Source Contributor (75+ PRs)",
+      "issuer": "GitHub Community",
+      "year": "2026"
+    },
+    {
+      "name": "Git & GitHub Open-Source Workflows",
+      "issuer": "Open-Source Ecosystem",
+      "year": "2026"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Apache Superset",
+      "description": "Data visualization and modern business intelligence platform.",
+      "stack": ["Python", "TypeScript"],
+      "repo": "adityasharma-wrk/superset",
+      "url": "https://github.com/adityasharma-wrk/superset"
+    },
+    {
+      "name": "Submitty",
+      "description": "Automated homework submission, grading, and TA workflow system.",
+      "stack": ["PHP", "Python"],
+      "repo": "adityasharma-wrk/Submitty",
+      "url": "https://github.com/adityasharma-wrk/Submitty"
+    },
+    {
+      "name": "AgentReplay",
+      "description": "Deterministic replay of all tool calls for AI Agents.",
+      "stack": ["Python", "AI Agents"],
+      "repo": "adityasharma-wrk/AgentReplay",
+      "url": "https://github.com/adityasharma-wrk/AgentReplay"
+    },
+    {
+      "name": "Metasploit",
+      "description": "Open-source security research and penetration testing framework.",
+      "stack": ["Ruby", "Security"],
+      "repo": "adityasharma-wrk/metasploit-framework",
+      "url": "https://github.com/adityasharma-wrk/metasploit-framework"
+    },
+    {
+      "name": "CircuitVerse",
+      "description": "Digital logic design and interactive circuit simulation platform.",
+      "stack": ["Ruby", "JavaScript"],
+      "repo": "adityasharma-wrk/CircuitVerse",
+      "url": "https://github.com/adityasharma-wrk/CircuitVerse"
+    },
+    {
+      "name": "Oppia",
+      "description": "Interactive open-source learning platform for accessible education.",
+      "stack": ["Python", "TypeScript"],
+      "repo": "adityasharma-wrk/oppia",
+      "url": "https://github.com/adityasharma-wrk/oppia"
+    },
+    {
+      "name": "Mifos Web App",
+      "description": "Modern Angular web interface for Mifos X financial inclusion.",
+      "stack": ["TypeScript", "Angular"],
+      "repo": "adityasharma-wrk/web-app",
+      "url": "https://github.com/adityasharma-wrk/web-app"
+    },
+    {
+      "name": "Music Blocks",
+      "description": "Visual programming microworld for music and mathematics.",
+      "stack": ["JavaScript", "HTML5"],
+      "repo": "adityasharma-wrk/musicblocks",
+      "url": "https://github.com/adityasharma-wrk/musicblocks"
+    },
+    {
+      "name": "AlgoQuest",
+      "description": "Full-stack cohort and interactive learning platform.",
+      "stack": ["TypeScript", "Fullstack"],
+      "repo": "adityasharma-wrk/AlgoQuest",
+      "url": "https://github.com/adityasharma-wrk/AlgoQuest"
+    }
+  ],
+  "skills": {
+    "languages": ["Python", "TypeScript", "JavaScript", "C++", "Java", "HTML5", "CSS3"],
+    "frameworks": ["React", "Next.js", "Node.js", "FastAPI", "Tailwind CSS"],
+    "infra": ["Docker", "GitHub Actions", "Linux", "Ubuntu"],
+    "databases": ["PostgreSQL", "MySQL", "MongoDB"],
+    "tools": ["Git", "GitHub", "VS Code", "Postman", "npm"]
+  },
+  "skillicons": {
+    "dev": "py,ts,js,cpp,java,react,nextjs,nodejs,fastapi,tailwind,html,css",
+    "infra": "docker,githubactions,linux,ubuntu,postgres,mysql,mongodb",
+    "tools": "git,github,vscode,postman,npm"
+  },
+  "socials": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/adityasharma-wrk",
+      "icon": "github",
+      "handle": "@adityasharma-wrk"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com",
+      "icon": "linkedin",
+      "handle": "Connect"
+    },
+    {
+      "label": "X",
+      "url": "https://x.com",
+      "icon": "x",
+      "handle": "Follow"
+    },
+    {
+      "label": "Website",
+      "url": "https://github.com/adityasharma-wrk?tab=repositories",
+      "icon": "website",
+      "handle": "Repositories"
+    }
+  ],
+  "email": "adityasharma-wrk@users.noreply.github.com",
+  "website": "https://github.com/adityasharma-wrk",
+  "blog": null,
+  "blog_posts": [],
+  "more_projects": [],
+  "honors": [],
+  "projects_auto": {
+    "enabled": true,
+    "limit": 6,
+    "exclude": ["adityasharma-wrk"]
+  },
+  "now": "Shipping open-source PRs across Apache Superset, Mifos, SugarLabs & building AI tools.",
+  "wakatime": null,
+  "linkedin": {
+    "experience": "https://github.com/adityasharma-wrk?tab=repositories",
+    "certifications": "https://github.com/adityasharma-wrk?tab=achievements"
+  },
+  "cv": null,
+  "oss": {
+    "exclude": []
+  }
+}
