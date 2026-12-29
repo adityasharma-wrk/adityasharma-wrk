@@ -1,60 +1,59 @@
-<div align="center">
-  <!-- Cel-Shaded Stealth Jet Airstrike Hero (adityasharma-wrk -> Drone/Bomb -> ISSUE -> BOOM -> FIXED) -->
+<p align="center">
   <img src="./assets/hero-airstrike.svg" width="100%" alt="Aditya Sharma Stealth Jet Airstrike" />
+</p>
 
-  <br/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=adityasharma-wrk&label=SIGNAL%20HITS&color=f59e0b&labelColor=0e1118&style=flat-square" alt="Signal Hits" />
+</p>
+
+<!-- Row 1: 50% + 50% Loud Live Bento Stats & Combat Streak -->
+<p align="center"><img src="./assets/bento/bento-stats.svg" width="50%" alt="GitHub Telemetry Stats" /><img src="./assets/bento/bento-streak.svg" width="50%" alt="Combat Streak & Readiness" /></p>
+
+<p align="center">
   <img src="./assets/divider-blast.svg" width="100%" alt="missile divider" />
+</p>
 
-  <!-- Palantir / Anduril Isometric Operator Plane -->
+<!-- Row 2: Palantir / Anduril Multimodal Operator Plane -->
+<p align="center">
   <img src="./assets/dossier-isometric.svg" width="100%" alt="Multimodal Operator Plane" />
+</p>
 
-  <br/>
+<!-- Row 3: 3x2 Clickable Anduril Deployment Pod Bento Grid (33.33% each) -->
+<p align="center"><a href="https://github.com/adityasharma-wrk/superset"><img src="./assets/bento/proj-superset.svg" width="33.33%" alt="01 Apache Superset" /></a><a href="https://github.com/adityasharma-wrk/Submitty"><img src="./assets/bento/proj-submitty.svg" width="33.33%" alt="02 Submitty" /></a><a href="https://github.com/adityasharma-wrk/metasploit-framework"><img src="./assets/bento/proj-metasploit.svg" width="33.33%" alt="03 Metasploit" /></a><br/><a href="https://github.com/adityasharma-wrk/AgentReplay"><img src="./assets/bento/proj-agentreplay.svg" width="33.33%" alt="04 AgentReplay" /></a><a href="https://github.com/adityasharma-wrk/CircuitVerse"><img src="./assets/bento/proj-circuitverse.svg" width="33.33%" alt="05 CircuitVerse" /></a><a href="https://github.com/adityasharma-wrk/oppia"><img src="./assets/bento/proj-oppia.svg" width="33.33%" alt="06 Oppia" /></a></p>
+
+<p align="center">
   <img src="./assets/divider-blast.svg" width="100%" alt="missile divider" />
+</p>
 
-  <!-- Steelfin Opening CAD Wireframe Missile Blueprint -->
+<!-- Row 4: Steelfin Opening CAD Wireframe Missile Blueprint -->
+<p align="center">
   <img src="./assets/steelfin-blueprint.svg" width="100%" alt="Steelfin Modular Blueprint" />
+</p>
 
-  <br/>
-  <img src="./assets/divider-blast.svg" width="100%" alt="missile divider" />
-
-  <!-- US Pentagon 5-Ring Command HQ -->
-  <img src="./assets/pentagon-ops.svg" width="100%" alt="Pentagon HQ Active Deployments" />
-
-  <br/>
-  <sub>
-    <a href="https://github.com/adityasharma-wrk/superset">01 · Apache Superset</a> &nbsp;·&nbsp;
-    <a href="https://github.com/adityasharma-wrk/Submitty">02 · Submitty</a> &nbsp;·&nbsp;
-    <a href="https://github.com/adityasharma-wrk/metasploit-framework">03 · Metasploit</a> &nbsp;·&nbsp;
-    <a href="https://github.com/adityasharma-wrk/AgentReplay">04 · AgentReplay</a> &nbsp;·&nbsp;
-    <a href="https://github.com/adityasharma-wrk/CircuitVerse">05 · CircuitVerse</a>
-  </sub>
-
-  <br/><br/>
-  <img src="./assets/divider-blast.svg" width="100%" alt="missile divider" />
-
-  <!-- Live Battle City Tank Battle Contribution Arena (Auto-Synced Daily via GraphQL) -->
+<!-- Row 5: Live Battle City Tank Battle Contribution Arena -->
+<p align="center">
   <img src="./assets/tank-battle.svg" width="100%" alt="Tank Battle Contribution Arena" />
+</p>
 
-  <br/>
+<!-- Row 6: 50% Pentagon 5-Ring HQ + 50% Live Campaign Log -->
+<p align="center"><img src="./assets/bento/bento-pentagon.svg" width="50%" alt="Pentagon 5-Ring HQ" /><img src="./assets/bento/bento-campaign.svg" width="50%" alt="Live Campaign Log" /></p>
+
+<!-- Collapsible Full Operator Dossier HUD -->
+<details>
+  <summary><b>⚡ Open Full Operator Dossier Console (VANGUARD HUD)</b></summary>
+  <p align="center">
+    <br/>
+    <img src="./assets/operator-dossier.svg" width="100%" alt="Operator Dossier Live Stats" />
+  </p>
+</details>
+
+<p align="center">
   <img src="./assets/divider-blast.svg" width="100%" alt="missile divider" />
+</p>
 
-  <!-- Live Operator Dossier Stats HUD (Auto-Synced Daily via GraphQL) -->
-  <img src="./assets/operator-dossier.svg" width="100%" alt="Operator Dossier Live Stats" />
+<!-- Row 7: 3x Clickable Tactical Comms Pills (33.33% each) + Walkie-Talkie Footer -->
+<p align="center"><a href="https://github.com/adityasharma-wrk"><img src="./assets/bento/comms-github.svg" width="33.33%" alt="GitHub HQ" /></a><a href="https://github.com/adityasharma-wrk?tab=repositories"><img src="./assets/bento/comms-repos.svg" width="33.33%" alt="Deployments" /></a><a href="https://github.com/adityasharma-wrk?tab=stars"><img src="./assets/bento/comms-stars.svg" width="33.33%" alt="Tracked Stars" /></a></p>
 
-  <br/>
-  <img src="./assets/divider-blast.svg" width="100%" alt="missile divider" />
-
-  <!-- Tactical Radio / Walkie-Talkie Comms -->
-  <a href="https://github.com/adityasharma-wrk">
-    <img src="https://img.shields.io/badge/GITHUB-0d1016?style=for-the-badge&logo=github&logoColor=38bdf8" alt="GitHub" />
-  </a>
-  <a href="https://github.com/adityasharma-wrk?tab=repositories">
-    <img src="https://img.shields.io/badge/DEPLOYMENTS-0d1016?style=for-the-badge&logo=git&logoColor=f97316" alt="Repositories" />
-  </a>
-  <a href="https://github.com/adityasharma-wrk?tab=stars">
-    <img src="https://img.shields.io/badge/TRACKED_STARS-0d1016?style=for-the-badge&logo=githubsponsors&logoColor=10b981" alt="Stars" />
-  </a>
-
-  <br/><br/>
+<p align="center">
   <img src="./assets/comms-walkietalkie.svg" width="100%" alt="Tactical Walkie-Talkie Comms" />
-</div>
+</p>
