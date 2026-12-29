@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="210" viewBox="0 0 300 210" fill="none">
+  <defs>
+    <style>
+      .disp { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes ledBlink { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+      .led { animation: ledBlink 2.2s ease-in-out infinite; }
+    </style>
+  </defs>
+  <!-- 8px gutter -> card at (8,8,284,194) -->
+  <path d="M 32.0 8.0 L 268.0 8.0 C 288.6 8.0, 292.0 11.4, 292.0 32.0 L 292.0 178.0 C 292.0 198.6, 288.6 202.0, 268.0 202.0 L 32.0 202.0 C 11.4 202.0, 8.0 198.6, 8.0 178.0 L 8.0 32.0 C 8.0 11.4, 11.4 8.0, 32.0 8.0 Z" fill="#0e1118" stroke="#222733" stroke-width="1.5"/>
+  <!-- Top Accent Bar -->
+  <path d="M 32.0 24.0 L 62.0 24.0 C 68.9 24.0, 70.0 25.1, 70.0 32.0 L 70.0 42.0 C 70.0 48.9, 68.9 50.0, 62.0 50.0 L 32.0 50.0 C 25.1 50.0, 24.0 48.9, 24.0 42.0 L 24.0 32.0 C 24.0 25.1, 25.1 24.0, 32.0 24.0 Z" fill="#10b981" fill-opacity="0.16" stroke="#10b981" stroke-width="1.2"/>
+  <text x="47" y="41" text-anchor="middle" class="mono" font-size="11.5" font-weight="800" fill="#10b981">02</text>
+
+  <!-- Anduril LED Cluster -->
+  <circle cx="244" cy="37" r="3.2" fill="#10b981" class="led"/>
+  <circle cx="256" cy="37" r="3.2" fill="#10b981"/>
+  <circle cx="268" cy="37" r="3.2" fill="#334155"/>
+
+  <text x="24" y="78" class="mono" font-size="9.5" font-weight="700" fill="#10b981" letter-spacing="1">AUTOMATION</text>
+  <text x="24" y="106" class="disp" font-size="21" font-weight="800" fill="#f8fafc">Submitty</text>
+  <text x="24" y="130" class="disp" font-size="12.5" fill="#94a3b8">Automated grading &amp; submission</text>
+
+  <!-- Bottom Meta Row -->
+  <line x1="24" y1="154" x2="276" y2="154" stroke="#1e2430" stroke-width="1"/>
+  <circle cx="31" cy="176" r="4" fill="#10b981"/>
+  <text x="42" y="180" class="mono" font-size="10.5" font-weight="700" fill="#cbd5e1">PHP / Python</text>
+  <text x="274" y="180" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#10b981">DEPLOY ↗</text>
+</svg>

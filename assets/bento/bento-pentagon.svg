@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="340" viewBox="0 0 450 340" fill="none">
+  <defs>
+    <linearGradient id="pSweep" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .ink { stroke: #07080c; stroke-width: 1.6; stroke-linejoin: round; }
+      @keyframes pSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes cDash { to { stroke-dashoffset: -20; } }
+      .sweep { transform-origin: 225px 186px; animation: pSpin 5.5s linear infinite; }
+      .corr { stroke-dasharray: 4 4; animation: cDash 1.8s linear infinite; }
+    </style>
+  </defs>
+  <path d="M 38.0 8.0 L 412.0 8.0 C 437.8 8.0, 442.0 12.2, 442.0 38.0 L 442.0 302.0 C 442.0 327.8, 437.8 332.0, 412.0 332.0 L 38.0 332.0 C 12.2 332.0, 8.0 327.8, 8.0 302.0 L 8.0 38.0 C 8.0 12.2, 12.2 8.0, 38.0 8.0 Z" fill="#0d1017" stroke="#222733" stroke-width="1.5"/>
+  <text x="32" y="42" class="mono" font-size="10.5" font-weight="800" fill="#f97316" letter-spacing="1.2">PENTAGON_HQ // 5-RING COMMAND</text>
+
+  <!-- 5 Concentric Pentagon Rings centered at (225, 186) -->
+  <polygon points="225,84 322,155 285,269 165,269 128,155" fill="#323a2c" class="ink"/>
+  <polygon points="225,104 303,161 273,253 177,253 147,161" fill="#1e242e" stroke="#475569" stroke-width="1.1"/>
+  <polygon points="225,124 284,167 261,237 189,237 166,167" fill="#3e4735" stroke="#07080c" stroke-width="1.3"/>
+  <polygon points="225,144 265,173 250,221 200,221 185,173" fill="#171c25" stroke="#38bdf8" stroke-width="1"/>
+  <polygon points="225,162 248,179 239,206 211,206 202,179" fill="#0b1220" stroke="#f97316" stroke-width="1.5"/>
+
+  <g class="sweep">
+    <path d="M 225 186 L 225 164 A 22 22 0 0 1 244 175 Z" fill="url(#pSweep)"/>
+    <line x1="225" y1="186" x2="225" y2="164" stroke="#38bdf8" stroke-width="1.3"/>
+  </g>
+
+  <line x1="225" y1="186" x2="225" y2="84" stroke="#38bdf8" stroke-width="1.4" class="corr"/>
+  <line x1="225" y1="186" x2="322" y2="155" stroke="#10b981" stroke-width="1.4" class="corr"/>
+  <line x1="225" y1="186" x2="285" y2="269" stroke="#ef4444" stroke-width="1.4" class="corr"/>
+  <line x1="225" y1="186" x2="165" y2="269" stroke="#f97316" stroke-width="1.4" class="corr"/>
+  <line x1="225" y1="186" x2="128" y2="155" stroke="#a855f7" stroke-width="1.4" class="corr"/>
+
+  <text x="225" y="185" text-anchor="middle" class="mono" font-size="9" font-weight="800" fill="#f8fafc">HQ</text>
+  <text x="225" y="196" text-anchor="middle" class="mono" font-size="7.5" fill="#fb923c">ADITYA</text>
+
+  <!-- Wing Labels -->
+  <text x="225" y="72" text-anchor="middle" class="mono" font-size="9.5" font-weight="800" fill="#38bdf8">01 SUPERSET</text>
+  <text x="334" y="156" text-anchor="start" class="mono" font-size="9.5" font-weight="800" fill="#10b981">02 SUBMITTY</text>
+  <text x="296" y="286" text-anchor="start" class="mono" font-size="9.5" font-weight="800" fill="#ef4444">03 METASPLOIT</text>
+  <text x="154" y="286" text-anchor="end" class="mono" font-size="9.5" font-weight="800" fill="#f97316">04 AGENTREPLAY</text>
+  <text x="116" y="156" text-anchor="end" class="mono" font-size="9.5" font-weight="800" fill="#a855f7">05 CIRCUITVERSE</text>
+
+  <text x="225" y="314" text-anchor="middle" class="mono" font-size="9" fill="#64748b">5 ACTIVE OPEN-SOURCE SECTORS · STATUS: OPERATIONAL</text>
+</svg>

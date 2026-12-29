@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="76" viewBox="0 0 300 76" fill="none">
+  <defs>
+    <style>
+      .disp { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <path d="M 28.0 8.0 L 272.0 8.0 C 289.2 8.0, 292.0 10.8, 292.0 28.0 L 292.0 48.0 C 292.0 65.2, 289.2 68.0, 272.0 68.0 L 28.0 68.0 C 10.8 68.0, 8.0 65.2, 8.0 48.0 L 8.0 28.0 C 8.0 10.8, 10.8 8.0, 28.0 8.0 Z" fill="#0e1118" stroke="#f59e0b" stroke-width="1.4"/>
+  <circle cx="34" cy="38" r="5" fill="#f59e0b"/>
+  <text x="50" y="34" class="disp" font-size="15" font-weight="800" fill="#f8fafc">Deployments</text>
+  <text x="50" y="51" class="mono" font-size="9.5" fill="#94a3b8">All public repositories</text>
+  <text x="272" y="43" text-anchor="end" class="mono" font-size="14" font-weight="800" fill="#f59e0b">↗</text>
+</svg>
